@@ -1,5 +1,6 @@
-streamlit
+streamlit>=1.50
 scikit-learn
 joblib
 nltk
 numpy
+pandas
